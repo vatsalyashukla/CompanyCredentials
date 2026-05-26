@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestingCalculator">
+    <parameter name="numberOne" value="16"/>
+    <parameter name="numberTwo" value="4"/>
+
+    <test name="TestingAdditionAndSubtraction">
+        <classes>
+            <class name="com.epam.campus.testng.CalculatorParameterizedTest" >
+            </class>
+        </classes>
+    </test>
+</suite>

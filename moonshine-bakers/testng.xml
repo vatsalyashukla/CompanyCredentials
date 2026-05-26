@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="All Test Suite">
+
+    <parameter name="vendorName" value="STARBUCKS"/>
+    <parameter name="mealCategory" value="SNACKS"/>
+
+    <test name="Meal App Smoke Tests">
+
+        <groups>
+            <run>
+                <include name="smoke"></include>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="com.mealapp.ordering.TestOrder">
+            </class>
+            <class name="com.mealapp.ordering.TestPrice">
+            </class>
+            <class name="com.mealapp.ordering.TestOrderWithAddon">
+
+            </class>
+        </classes>
+
+    </test>
+</suite>

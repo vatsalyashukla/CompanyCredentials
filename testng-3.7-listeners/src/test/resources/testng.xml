@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestingCalculator">
+    <listeners>
+        <listener class-name="com.epam.campus.testng.Listener"/>
+    </listeners>
+    <test name="TestingAdditionAndSubtraction">
+        <classes>
+            <class name="com.epam.campus.testng.TestCalculator" >
+            </class>
+        </classes>
+    </test>
+</suite>

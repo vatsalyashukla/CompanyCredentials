@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestingCalculator" parallel ="instances" thread-count="4" >
+<!--    duplicate tests which are to be run in parallel-->
+<test name="TestingAdditionAndSubtraction">
+    <classes>
+        <class name="com.epam.campus.testng.CalculatorAdditionTest" >
+            <methods>
+
+                <exclude name="testNegativeAddition"></exclude>
+            </methods>
+        </class>
+    </classes>
+</test>
+    <test name="TestingMultiplicationAndDivide">
+        <classes>
+            <class name="com.epam.campus.testng.CalculatorMultiplicationTest">
+                <methods>
+                    <include name="testDivisionByZero"></include>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="testing"></test>
+</suite>

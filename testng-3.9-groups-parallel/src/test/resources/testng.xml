@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestingCalculator" parallel="methods" thread-count="4">
+    <listeners>
+        <listener class-name="com.epam.campus.testng.ListenerForParallelExecutionVerification"/>
+    </listeners>
+    <test name="ArithmeticTests">
+
+        <groups>
+            <run>
+                <include name="arithmetic-group"/>
+                <include name="advanced-group"/>
+                <exclude name="edge-cases-group"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.epam.campus.testng.CalculatorGroupTest" >
+            </class>
+        </classes>
+    </test>
+</suite>
+
+
+

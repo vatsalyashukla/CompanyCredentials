@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestingCalculator" parallel="methods" thread-count="4" >
+    <parameter name="deposit" value="500"/>
+    <parameter name="expectedBalance" value="500"/>
+    <listeners>
+        <listener class-name="com.epam.campus.BankAccountTestListener"/>
+    </listeners>
+    <test name="Testing Calculator">
+        <classes>
+            <class name="com.epam.campus.BankAccountAdvancedControlTests" />
+            <class name="com.epam.campus.BankAccountDataDrivenTests"></class>
+            <class name="com.epam.campus.BankAccountExceptionTests"></class>
+            <class name="com.epam.campus.BankAccountParameterizedTests"></class>
+            <class name="com.epam.campus.BankAccountInitializationTests"></class>
+        </classes>
+    </test>
+</suite>

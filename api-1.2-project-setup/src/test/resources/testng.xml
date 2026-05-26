@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Testing user information"  >
+
+    <test name="Testing user information">
+        <classes>
+            <class name="com.epam.campus.restassured.SampleTest"/>
+        </classes>
+    </test>
+</suite>
